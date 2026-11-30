@@ -22,6 +22,125 @@
   ],
   "albume": [
     {
+      "id": "ziua-nationala-gradinita-2026",
+      "titlu": "Ziua Națională a României la Grădinița „Lumea Copilăriei”",
+      "categorie": "gradinite",
+      "anScolar": "2026-2027",
+      "data": "",
+      "clase": [
+        "Toate grupele"
+      ],
+      "descriere": "Cu ocazia Zilei Naționale a României, copiii de la Grădinița cu Program Normal „Lumea Copilăriei” au desfășurat activități care au marcat această zi.",
+      "etichete": [
+        "Ziua Națională",
+        "1 Decembrie",
+        "grădiniță",
+        "educație timpurie",
+        "tradiții"
+      ],
+      "publicat": true,
+      "coperta": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-1.jpg",
+      "video": [],
+      "foto": [
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-1.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-1.jpg",
+          "w": 1440,
+          "h": 1211,
+          "alt": "Copiii unei grupe, în ii și cămăși populare, împreună cu doamna educatoare, în fața tablei interactive",
+          "titlu": "Grupa, în straie populare"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-2.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-2.jpg",
+          "w": 1440,
+          "h": 1071,
+          "alt": "Copiii, în ii și cămăși populare, alături de doamna educatoare, lângă drapelul României",
+          "titlu": "Toți în ii"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-3.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-3.jpg",
+          "w": 1440,
+          "h": 1086,
+          "alt": "Copiii unei grupe, în ii, cu steaguri tricolore, alături de doamna educatoare",
+          "titlu": "Cu tricolorul în mâini"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-4.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-4.jpg",
+          "w": 720,
+          "h": 399,
+          "alt": "Copii în ii și cămăși populare, cu inimioare tricolore din hârtie",
+          "titlu": "Inimioare tricolore"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-5.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-5.jpg",
+          "w": 1600,
+          "h": 1265,
+          "alt": "Copiii, așezați în cerc, țin steaguri mici împreună cu doamna educatoare",
+          "titlu": "Cercul cu steaguri"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-6.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-6.jpg",
+          "w": 1600,
+          "h": 1200,
+          "alt": "Copiii și doamna educatoare își unesc mâinile deasupra unei inimi tricolore",
+          "titlu": "Mâinile unite"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-7.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-7.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "Brățară de hârtie cu mesajul „Mândră că sunt româncă!”, purtată la mâneca unei ii",
+          "titlu": "„Mândră că sunt româncă!”"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-8.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-8.jpg",
+          "w": 1600,
+          "h": 1200,
+          "alt": "Patru copii colorează fișa „Comoara meșteșugarilor români”",
+          "titlu": "Comoara meșteșugarilor români"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-9.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-9.jpg",
+          "w": 1600,
+          "h": 902,
+          "alt": "Copiii arată diplomele primite, alături de doamna educatoare",
+          "titlu": "Diplomele"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-10.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-10.jpg",
+          "w": 1024,
+          "h": 1280,
+          "alt": "Colaj cu portrete ale copiilor în costume populare, cu drapelul României în fundal",
+          "titlu": "Portrete în costume populare"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-11.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-11.jpg",
+          "w": 1153,
+          "h": 1440,
+          "alt": "Colaj cu alte portrete ale copiilor în costume populare, cu drapelul României în fundal",
+          "titlu": "Alte portrete"
+        },
+        {
+          "src": "images/galerie/2026-2027/ziua-nationala-gradinita/ziua-nationala-gradinita-12.jpg",
+          "mic": "images/galerie/2026-2027/ziua-nationala-gradinita/mici/ziua-nationala-gradinita-12.jpg",
+          "w": 1600,
+          "h": 1022,
+          "alt": "Doamnele educatoare, în ii, lângă drapelul României",
+          "titlu": "Doamnele educatoare"
+        }
+      ]
+    },
+    {
       "id": "gradinite-2026",
       "titlu": "Grădinițele pregătite pentru noul an școlar",
       "categorie": "gradinite",
