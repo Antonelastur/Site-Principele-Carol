@@ -20,7 +20,7 @@
     <meta property="og:image:alt" content="Clădirea Școlii Gimnaziale „Principele Carol” văzută printre două coloane, de peste drum">
     <meta name="twitter:card" content="summary_large_image">
     <script>document.documentElement.classList.add('js');</script>
-    <link rel="stylesheet" href="css/acasa.css?v=1">
+    <link rel="stylesheet" href="css/acasa.css?v=2">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -125,12 +125,28 @@
                 </ul>
                 <p class="secretariat-scurt">Secretariatul vă așteaptă de la 8:00 la 15:00. Telefon: <a href="tel:0230230928">0230 230 928</a></p>
             </div>
-            <figure class="arc">
+            <!-- Sărbători de iarnă: globul cu școala. Până pe 7 ianuarie 2027; după această dată
+                 scriptul de mai jos readuce singur fotografia fațadei. La final se pot șterge
+                 blocul acesta și scriptul, iar figura .arc rămâne fără atributul hidden. -->
+            <figure class="arc arc-sarbatori" id="arc-sarbatori">
                 <div class="arc-cadru">
-                    <img src="images/scoala-fatada-1200.jpg" srcset="images/scoala-fatada-1200.jpg 1200w, images/scoala-fatada-2000.jpg 2000w" sizes="(max-width: 60rem) 100vw, 520px" alt="Fațada Școlii Gimnaziale „Principele Carol” din Gura Humorului, cu intrarea în arc" width="2000" height="1290" fetchpriority="high">
+                    <img src="images/glob-craciun-scoala-1000.jpg" srcset="images/glob-craciun-scoala-600.jpg 600w, images/glob-craciun-scoala-1000.jpg 1000w" sizes="(max-width: 60rem) 220px, 520px" alt="Glob de Crăciun cu desenul clădirii școlii în albastru, cu fundă și ramă aurie, agățat într-un brad" width="1000" height="996" fetchpriority="high">
+                </div>
+                <figcaption class="urare">Sărbători fericite!</figcaption>
+            </figure>
+            <figure class="arc" id="arc-fatada" hidden>
+                <div class="arc-cadru">
+                    <img src="images/scoala-fatada-1200.jpg" srcset="images/scoala-fatada-1200.jpg 1200w, images/scoala-fatada-2000.jpg 2000w" sizes="(max-width: 60rem) 100vw, 520px" alt="Fațada Școlii Gimnaziale „Principele Carol” din Gura Humorului, cu intrarea în arc" width="2000" height="1290" loading="lazy">
                 </div>
                 <figcaption>Clădirea școlii, Bulevardul Bucovinei nr. 25</figcaption>
             </figure>
+            <script>
+                /* După 7 ianuarie 2027 revine automat fotografia fațadei */
+                if (new Date() >= new Date(2027, 0, 8)) {
+                    document.getElementById('arc-sarbatori').hidden = true;
+                    document.getElementById('arc-fatada').hidden = false;
+                }
+            </script>
         </div>
     </section>
 

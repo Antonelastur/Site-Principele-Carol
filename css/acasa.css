@@ -138,6 +138,13 @@ html.no-gradient-text .acasa-proiecte h2, html.no-gradient-text .site-footer .fo
 .arc-cadru img { width: 100%; height: 100%; object-fit: cover; object-position: 56% 50%; border-radius: inherit; }
 .arc figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); text-align: center; }
 
+/* Sărbători de iarnă: globul cu școala, în același arc auriu, cu urarea dedesubt */
+.arc[hidden] { display: none; }
+.arc-sarbatori .arc-cadru { aspect-ratio: 1 / 1; max-height: none; }
+.arc-sarbatori .arc-cadru img { object-position: 50% 50%; }
+.arc-sarbatori .urare { margin-top: var(--space-md); font-family: var(--font-display); font-weight: 700; font-size: clamp(1.75rem, 1.6vw + 1rem, 2.5rem); line-height: 1.1; color: var(--color-ink); }
+.arc-sarbatori .urare::after { content: ""; display: block; width: 4.5rem; height: 3px; margin: var(--space-sm) auto 0; border-radius: 3px; background: var(--gold-gradient); }
+
 /* ============ 2. Noutăți ============ */
 .acasa-noutati { padding-block: var(--section-gap-s); }
 .noutati-grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap-columns); align-items: stretch; }
@@ -282,6 +289,10 @@ html.no-gradient-text .acasa-proiecte h2, html.no-gradient-text .site-footer .fo
     .arc-cadru { aspect-ratio: 16 / 8; border-radius: 50% 50% var(--radius-card) var(--radius-card) / 70% 70% var(--radius-card) var(--radius-card); }
     .arc figcaption { display: none; }
     .arc-cadru img { object-position: 50% 50%; }
+    .arc-sarbatori { justify-self: center; max-width: 220px; }
+    .arc-sarbatori .arc-cadru { aspect-ratio: 1 / 1; border-radius: 999px 999px var(--radius-card) var(--radius-card); }
+    .arc-sarbatori .urare { display: block; margin-top: var(--space-xs); font-size: 1.5rem; }
+    .arc-sarbatori .urare::after { margin-top: var(--space-xs); }
     .acasa-hero h1 { font-size: clamp(2rem, 5vw + 0.9rem, 3.25rem); }
     .noutati-grid, .parinti-grid, .revista-grid { grid-template-columns: minmax(0, 1fr); }
     .parinti-grid > .parinti-dreapta, .revista-grid > .revista-text { grid-column: auto; }
